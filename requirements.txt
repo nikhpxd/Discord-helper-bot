@@ -1,0 +1,15 @@
+aiohttp==3.7.4.post0
+async-timeout==3.0.1
+attrs==23.1.0
+chardet==4.0.0
+discord==2.3.2
+discord.py==2.4.0
+idna==3.4
+multidict==6.0.4
+pypng==0.20220715.0
+qrcode==7.4.2
+typing_extensions==4.7.1
+yarl==1.9.2
+asyncio==3.4.3
+pymongo==4.5.0
+requests==2.31.0
